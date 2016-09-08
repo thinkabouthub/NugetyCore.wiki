@@ -6,3 +6,10 @@ As anyone attempting to create a useful plug-in\modular architecture with [.NET 
 
 It is these differences that have made a concept such as Nugety possible without having to compromise on the fundamental vision, design or outcome.
 
+
+
+
+#.NET Framework#
+
+
+##Compromises##
