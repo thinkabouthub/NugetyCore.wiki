@@ -6,7 +6,7 @@ As anyone attempting to create a useful plug-in\modular architecture with [.NET 
 
 With the application domain gone and greater control over how and when a load context is used, the need for [Strong-Named assemblies](https://msdn.microsoft.com/en-us/library/wd40t7ad(v=vs.110).aspx) has also dissipated. We can now load a module assembly and its dependencies into a single, isolated load context. We can also ensure that the module assembly and its dependencies are loaded from the same location. The only time an assembly is shared between load contexts is when it exists in the [default load context](https://github.com/dotnet/corefx/blob/c063408071cda62b76f9fe46412d67a62e5017ea/src/System.Runtime.Loader/ref/System.Runtime.Loader.cs). This will usually be the case if the assembly is located in the default assembly probing path i.e. the bin directory.
 
-It is these differences that have made a concept such as Nugety possible without having to compromise on the fundamental vision, design and of course outcome.
+It is these differences that have made a concept such as Nugety possible without having to compromise on the fundamental vision, design or outcome.
 
 
 
