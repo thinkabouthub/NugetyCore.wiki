@@ -1,4 +1,4 @@
-While each module may be comprised of many assemblies, one of these assemblies must contain a known type. This type is usually an interface and is used by Nugety to identify the entry point or initialiser for the module. In the case of an ASP.NET Core application, the **IModuleInitializer** interface is often used.
+While each module may be comprised of many assemblies, one of these assemblies must contain a known type. This type is usually an interface and is used by Nugety to identify the entry point or initialiser for the module. 
 
 If Nugety is unable to discover an initialiser for your module, then the module will fail to load.
 
