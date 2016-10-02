@@ -11,4 +11,4 @@ var modules = new NugetyCatalog()
 ```
 
 ### Note
-Although most sample will likely use **IModuleInitializer**, this could in fact be any interface or class used to identify the initialiser for a module.
+Although most sample code will likely use **IModuleInitializer**, this could in fact be any interface or class used to identify the initialiser for a module.
