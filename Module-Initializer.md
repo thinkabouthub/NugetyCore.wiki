@@ -1,4 +1,4 @@
-While each module may be comprised of many assemblies, one of these assemblies must contain a known type. This type is usually an interface and is used by Nugety to identify the entry point or initialiser for the module. 
+While each module may be comprised of many assemblies, one of these assemblies must contain a known type. This type is usually an interface and is used by Nugety to identify the entry point or initialiser class for [loading a module](https://github.com/thinkabouthub/NugetyCore/wiki/Load-Module). 
 
 If Nugety is unable to discover an initialiser for your module, then the module will fail to load.
 
