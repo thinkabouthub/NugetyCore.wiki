@@ -19,4 +19,4 @@ Nugety allows all related aspects of a feature, including Services, Components a
 
 ## How do I [Get Started](https://github.com/thinkabouthub/NugetyCore/wiki/getting-started/) with Nugety?
 
-## Where can I find latest [NuGet packages](https://www.nuget.org/packages?q=nugetycore) for Nugety?
+## Where can I find latest [NuGet packages](https://www.nuget.org/packages?q=nugetycore) for NugetyCore?
