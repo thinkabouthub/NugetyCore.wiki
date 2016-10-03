@@ -10,7 +10,7 @@ var modules = new NugetyCatalog()
 	.GetModules<IModuleInitializer>();
 ```
 
-By default, Nugety will register all modules made available via the module provider. However, this can be restricted to a defined list of modules 
+By default, Nugety will [register](https://github.com/thinkabouthub/NugetyCore/wiki/Module-Discovery) all modules made available via the module provider. However, this can be restricted to a defined list of modules 
 
 ```C#
 var modules = new NugetyCatalog()
