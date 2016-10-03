@@ -10,6 +10,14 @@ var modules = new NugetyCatalog()
 	.GetModules<IModuleInitializer>();
 ```
 
+By default, Nugety will register all modules made available via the module provider. However, this can be restricted to a defined list of modules 
+
+```C#
+var modules = new NugetyCatalog()
+    .FromDirectory()
+    .GetModules<IModuleInitializer>("CRMModule", "PayrollModule");
+```
+
 ### Creating an ASP.NET Core application?`
 Although any interface or class can be used to define the module intitialiser, if you're creating an ASP.NET Core application the **IModuleInitializer** interface is a convenient option.
 
