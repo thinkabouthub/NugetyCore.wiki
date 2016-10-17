@@ -11,7 +11,7 @@ Is the following code sample, Nugety will search the "DevelopmentModules" folder
 ```C#
 var modules = new NugetyCatalog()
 	.FromDirectory("DevelopmentModules")
-	.GetModules<IModuleInitializer>().Load();
+	.GetModules<IModuleInitializer>();
 ```
 
 ## Module Directory Structure
