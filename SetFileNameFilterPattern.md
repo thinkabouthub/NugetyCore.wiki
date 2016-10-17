@@ -1,4 +1,4 @@
-As each module may be comprised of many assemblies, to more efficiently find the [module Initialiser\entry point](https://github.com/thinkabouthub/NugetyCore/wiki/Module-Initializer) for a module, you may provide a search flter.
+As each module may be comprised of many assemblies, to more efficiently find the [module Initialiser\entry point](https://github.com/thinkabouthub/NugetyCore/wiki/Module-Initializer) for a module, you may provide a search filter using the **FileNameFilterPattern** property.
 
 ## Sample Code
 
