@@ -1,4 +1,4 @@
-While a Nugety catalog may contain many modules, by setting the **ModuleNameFilterPattern** property, it's possible to restrict the modules loaded via a filter pattern.
+While a Nugety catalog may contain many modules, it's possible to restrict the modules loaded by settig a filter pattern using the **FileNameFilterPattern** property.
 
 ## Sample Code
 
