@@ -19,7 +19,7 @@ var modules = new NugetyCatalog()
 ```
 
 ### Creating an ASP.NET Core application?`
-Although any interface or class can be used to define the module intitializer, if you're creating an ASP.NET Core application the **IModuleInitializer** interface is a convenient option.
+Although any interface or class can be used to define the module initializer, if you're creating an ASP.NET Core application the **IModuleInitializer** interface is a convenient option.
 
 IModuleInitializer is accessible via [NugetyCore.AspNetCore](https://www.myget.org/feed/nugety-core/package/nuget/NugetyCore.AspNetCore) and will allow your module to easily inject its own initialisation logic into the ASP.NET application startup.
 
